@@ -1,0 +1,9 @@
+# The repository is the public showcase only: README, LICENSE and screenshots.
+# The project folder itself (source, user data, caches, Sony assets, backups)
+# stays local and is never committed.
+*
+!.gitignore
+!README.md
+!LICENSE
+!screenshots/
+!screenshots/**
