@@ -1,8 +1,8 @@
 # PS4 Launcher
 
-**Завершённый личный лаунчер игр для Windows в стиле PS4.**
+**Личный лаунчер Windows-игр в стиле PS4**
 
-**A completed personal PS4-style game launcher for Windows.**
+**A personal PS4-style launcher for Windows games**
 
 [Русский](#русский) · [English](#english) · [Скриншоты](#screenshots) · [Лицензия](LICENSE)
 
@@ -10,168 +10,112 @@
 >
 > **This is not a PS4 emulator.** It launches regular Windows games.
 
-![Библиотека PS4 Launcher](screenshots/02-library.jpg)
+> **Проект не заброшен — он на паузе.** Сейчас это личная сборка под один конкретный ПК, и публичный релиз отложен на неопределённое время: лаунчер ещё нужно адаптировать и проверить на других компьютерах и версиях Windows. Репозиторий остаётся витриной проекта.
+>
+> **The project is paused, not abandoned.** Right now this is a personal build for one specific PC, and a public release is postponed indefinitely: the launcher still needs to be adapted and tested on other computers and Windows versions. This repository remains the project's showcase.
 
-## Статус проекта · Project status
-
-**RU.** Личный проект завершён как персональный срез и заморожен на неопределённый срок. Этот репозиторий — витрина, а не публичный релиз. Исходники, сборка, ключи, пользовательские данные и проприетарные активы здесь не публикуются. Дата общественной версии отсутствует; перед ней потребуются общая оптимизация под другое железо, расширенная проверка и отдельный аудит прав.
-
-**EN.** The personal project is complete as a personal snapshot and frozen for an indefinite period. This repository is a showcase, not a public release. Source code, builds, keys, user data and proprietary assets are not published here. There is no public-release date; a future public version would require general-hardware optimization, broader acceptance testing and a separate rights review.
-
-<a id="screenshots"></a>
-
-## Скриншоты · Screenshots
-
-Снимки текущего личного лаунчера, отобраны из 47 предоставленных кадров.
-
-Screenshots from the current personal launcher, curated from 47 supplied captures.
-
-### Приветствие и библиотека · Welcome and library
-
-| Приветствие · Welcome | Библиотека · Library |
-|:---:|:---:|
-| ![Приветствие](screenshots/01-welcome.jpg) | ![Библиотека](screenshots/02-library.jpg) |
-
-### Страница игры и Options · Game page and Options
-
-| Страница игры · Game page | Options |
-|:---:|:---:|
-| ![Страница игры](screenshots/03-game-page.jpg) | ![Options](screenshots/04-options.jpg) |
-
-### Производительность NVIDIA · NVIDIA performance
-
-| Основная страница · Main page | Пресеты DLSS · DLSS presets |
-|:---:|:---:|
-| ![Производительность](screenshots/05-performance.jpg) | ![Пресеты DLSS](screenshots/06-performance-dlss.jpg) |
-
-| Режим FPS · FPS modes |
-|:---:|
-| ![Режим FPS](screenshots/07-performance-fps.jpg) |
-
-### Добавление игры · Adding a game
-
-| Выбор файла · File browser | Системное ожидание · System loading |
-|:---:|:---:|
-| ![Выбор файла](screenshots/08-add-files.jpg) | ![Добавление игры](screenshots/09-add-loading.jpg) |
-
-| Поиск издания · Edition search |
-|:---:|
-| ![Поиск издания](screenshots/10-add-editions.jpg) |
-
-### Обложки и фоны · Covers and backgrounds
-
-| Источник обложки · Cover source | Выбор обложки · Cover picker |
-|:---:|:---:|
-| ![Источник обложки](screenshots/11-cover-sources.jpg) | ![Выбор обложки](screenshots/12-cover-picker.jpg) |
-
-| Выбор фона · Background picker |
-|:---:|
-| ![Выбор фона](screenshots/13-background-picker.jpg) |
-
-### «Что нового» · What's New
-
-| Лента PSN · PSN feed | Страница игры · Game hub |
-|:---:|:---:|
-| ![Что нового](screenshots/14-whats-new-feed.jpg) | ![Страница игры в What's New](screenshots/15-whats-new-hub.jpg) |
-
-### Уведомления и клавиатура · Notifications and keyboard
-
-| Всплывающая плашка · Toast | Экранная клавиатура · On-screen keyboard |
-|:---:|:---:|
-| ![Уведомление](screenshots/16-notification-toast.jpg) | ![Экранная клавиатура](screenshots/23-on-screen-keyboard.jpg) |
-
-### Профиль и системные страницы · Profile and system pages
-
-| Профиль · Profile | Звук · Sound |
-|:---:|:---:|
-| ![Профиль](screenshots/17-profile.jpg) | ![Звук](screenshots/18-sound.jpg) |
-
-| Дисплеи · Displays | Запуск · Startup |
-|:---:|:---:|
-| ![Дисплеи](screenshots/19-displays.jpg) | ![Запуск](screenshots/20-startup.jpg) |
-
-| Питание · Power | Темы · Themes |
-|:---:|:---:|
-| ![Питание](screenshots/21-power.jpg) | ![Темы](screenshots/22-themes.jpg) |
+![Библиотека PS4 Launcher · Library](screenshots/02-library.jpg)
 
 <a id="русский"></a>
 
 ## Русский
 
-### О проекте
+PS4 Launcher — оболочка для Windows-игр в привычном консольном стиле: горизонтальная библиотека, страницы игр, лента «Что нового» и системные страницы. Лаунчер сделан для личного использования, его интерфейс — на русском.
 
-PS4 Launcher — личная оболочка для Windows-игр: горизонтальная библиотека, страницы игр, собственный файловый браузер, PSN-лента, системные страницы и управление с клавиатуры или геймпада. Интерфейс лаунчера — на русском.
+### Почему релиз отложен
 
-Это завершённый **личный** срез, а не универсальная сборка. Проект настроен и проверяется на компьютере владельца; совместимость с произвольным железом не заявляется.
+Лаунчер создавался и проверялся на одном компьютере, поэтому многие его части зависят от конкретного окружения: видеокарты, драйверов, экранов, контроллеров и версии Windows. Для публичной версии их нужно сделать универсальными и проверить на разных ПК. Это главная причина, по которой релиз отложен, хотя проект не заброшен.
 
-### Что реализовано
+- **Другое железо и Windows.** Запуск игр, распознавание окна игры, автозапуск и скрытие рабочего стола проверены только на одной конфигурации.
+- **Производительность.** Лимит FPS и DLSS работают только на видеокартах NVIDIA и через отдельный личный инструмент; для других карт и драйверов нужно своё решение, а на чужих ПК ещё и права администратора.
+- **Экраны.** Интерфейс рассчитан на эталонные 1920×1080; другие разрешения, масштабирование Windows и несколько мониторов ещё не проверены.
+- **Контроллеры.** Поддержка геймпадов настроена под конкретные устройства; переподключение и сон/пробуждение не проверены.
+- **Права и сборка.** Часть графики и звука взята из PS4, поэтому перед публикацией нужна проверка прав; готовой переносимой сборки пока нет.
 
-- **Библиотека и страницы игр.** Горизонтальная лента обложек, анимированный выбор, Game Hub с обложкой, артом, описанием, жанрами, разработчиком, издателем, датой выхода, временем в игре и последним запуском.
-- **Options.** Переименование, выбор обложки и фона, путь к EXE, аргументы запуска, производительность и удаление из библиотеки. Избранного в текущей версии нет.
-- **Добавление игр.** Встроенный браузер дисков и папок, выбор EXE, поиск издания в PSN с резервным IGDB для PC, системный экран ожидания и автоматический подбор метаданных и изображений.
-- **Кеш изображений.** Оригиналы и экранные производные хранятся в версионированном кеше; повторные открытия переиспользуют готовые файлы. Ручной выбор не перезаписывается автоматическим, незавершённые записи восстанавливаются, невостребованные ресурсы удаляются только внутри кеша.
-- **«Что нового».** Публичная лента PSN с новинками и хитами, отдельные страницы игр, галерея и полноэкранный просмотр скриншотов. Локальные preview-производные уменьшают декодирование полных оригиналов.
-- **Волна и темы.** Прямой перенос WebGL2-рендера openPS4 на данных волны PS4 7.00: 9 664 вершины, 17 458 треугольников, 96 костей, позы камеры и цикл 266,67 секунды. Восемь цветовых тем основаны на оригинальных ассетах PS4 7.00 с откалиброванными палитрами волны. Видео-тем нет.
-- **Ввод, запуск и возврат.** Только клавиатура и геймпад; свежее нажатие PS/Home после нейтрального состояния, приоритет XInput/браузера, read-only HID-фолбэк для DS4 владельца, hot-swap и восстановление фокуса. Запуск игры, обнаружение окна, двухфазный возврат и учёт времени работают через существующий мост. Встроенный эмулятор контроллера не поставляется.
-- **Системные страницы.** Профиль и аватары, уведомления, музыка и звуки интерфейса, устройство вывода Windows, режимы дисплеев и монитор лаунчера, автозапуск, экспериментальное скрытие рабочего стола, питание. История уведомлений находится во временном профиле WebView2 и не сохраняется между обычными запусками.
-- **Производительность NVIDIA.** Лимит FPS, пресеты DLSS, версия библиотеки, обновление и откат через CLI-мост NvidiaGameProfiler 2.1. Это функции для NVIDIA; реальные записи в драйвер ещё требуют отдельной приёмки.
+### Что уже работает
 
-### Что проверено
-
-- 29 ноября 2026 года прошли 39 сценариев выбора обложек и адресный набор проверок клавиатуры/геймпада без зарегистрированных JS-ошибок.
-- Локальный handoff фиксирует нативные WebView2-прогоны запуска/возврата, сохранение времени игры, передачу фокуса и поведение ресурсов во время игры.
-- Это не сертификация публичного релиза. Длинные реальные игровые сессии, Alt-Tab, reconnect и sleep/resume физического контроллера, живые записи NVIDIA, многомониторные переключения и восстановление рабочего стола остаются отдельными пунктами приёмки.
-- Предыдущий упакованный кандидат заменён более поздними исправлениями исходников; нового переносимого пакета здесь нет.
+- **Библиотека и страницы игр.** Горизонтальная лента обложек с анимированным выбором; страница игры с обложкой, артом, описанием, метаданными, временем в игре и последним запуском.
+- **Добавление игр.** Выбор EXE, поиск изданий в PSN с запасным вариантом IGDB, автоматический подбор описаний и изображений.
+- **Options.** Переименование, обложка и фон, путь к EXE, аргументы запуска, производительность и удаление из библиотеки.
+- **«Что нового».** Лента PSN с новинками и хитами, галереи и полноэкранный просмотр скриншотов.
+- **Волна и темы.** Волна WebGL2 на данных PS4 7.00 и восемь цветовых тем на оригинальных ассетах PS4 7.00.
+- **Управление и запуск.** Клавиатура, геймпад и экранная клавиатура; запуск игры, возврат в лаунчер и учёт времени.
+- **Системные страницы.** Профиль, уведомления, звук, дисплеи, автозапуск, скрытие рабочего стола и питание.
+- **Производительность NVIDIA.** Лимит FPS, пресеты DLSS, обновление и восстановление DLSS DLL для каждой игры.
 
 ### Технологии
 
-Python, pywebview и Microsoft Edge WebView2; HTML/CSS/JavaScript без фронтенд-сборки. Волна — WebGL2 и прямой перенос рендера openPS4. Метаданные и изображения используют PSN, IGDB, Steam и SteamGridDB. Настройки NVIDIA проходят через NvidiaGameProfiler 2.1 CLI.
-
-Сцена 1920×1080 масштабируется целиком, но широкая проверка разных разрешений и DPI не выполнена.
-
-### Публикация и права
-
-В репозитории находятся только README, лицензия, `.gitignore` и скриншоты. Исходники и сборка остаются локальными. Конфигурация с ключами, библиотеки игр, состояние, логи, кеши, записи ввода, полные локальные пути и фирменные ресурсы прошивки не публикуются.
-
-Проект не связан с Sony Interactive Entertainment и не одобрен ею. PlayStation, PS4 и DualShock — торговые марки их владельцев. Обложки, звуки, фирменные и иные проприетарные материалы принадлежат их правообладателям. Разрешение владельца проекта не заменяет разрешение правообладателя; перед любой публичной сборкой права необходимо проверить отдельно.
+Python, CEF/DXGI, WebView2 fallback; HTML/CSS/JavaScript без фронтенд-сборки. Описания и изображения — из PSN, IGDB, Steam и SteamGridDB, настройки NVIDIA — через CLI-мост NvidiaGameProfiler 2.1.
 
 <a id="english"></a>
 
 ## English
 
-### About
+PS4 Launcher is a Windows game shell that looks and feels like a console: a horizontal library, game pages, a What's New feed and system pages. It is built for personal use, and its interface is in Russian.
 
-PS4 Launcher is a personal Windows game shell with a horizontal library, game pages, a built-in file browser, a PSN feed, system pages and keyboard/gamepad-only controls. The launcher UI is Russian.
+### Why the release is on hold
 
-This is a completed **personal** snapshot, not a universal build. It is tuned to and tested on its owner's computer; compatibility with arbitrary hardware is not claimed.
+The launcher was built and tested on a single computer, so many of its parts depend on one specific environment: the GPU, drivers, displays, controllers and the Windows version. For a public version these parts need to become universal and be tested on different PCs. That is the main reason the release is on hold, although the project is not abandoned.
 
-### Implemented functionality
+- **Other hardware and Windows.** Game launch, game window detection, startup and desktop hiding have only been tested on one configuration.
+- **Performance.** The FPS limit and DLSS work only on NVIDIA GPUs and through a separate personal tool; other GPUs and drivers need their own solution, and other PCs also need administrator rights.
+- **Screens.** The interface is designed for a reference 1920×1080; other resolutions, Windows scaling and multiple monitors are not tested yet.
+- **Controllers.** Gamepad support is tuned to specific devices; reconnects and sleep/wake are not tested yet.
+- **Rights and packaging.** The installer and portable package are for private use. Some graphics and sounds come from the PS4, and public distribution requires the appropriate permissions.
 
-- **Library and game pages.** A horizontal cover row, animated selection and a Game Hub with cover, artwork, description, genres, developer, publisher, release date, playtime and last launch.
-- **Options.** Rename, cover/background selection, EXE path, launch arguments, Performance and removal from the library. Favorites are not part of the current version.
-- **Adding games.** A built-in drive/folder/EXE browser, PSN edition search with IGDB fallback for PC, a system loading screen and automatic metadata/artwork preparation.
-- **Image cache.** Originals and screen-sized derivatives live in a versioned cache; repeated opens reuse prepared files. Manual choices are not overwritten automatically, interrupted writes are recovered, and unused resources are collected only inside the cache.
-- **What's New.** A public PSN feed with new releases and hits, game hubs, galleries and fullscreen screenshot viewing. Local preview derivatives reduce decoding of full-resolution originals.
-- **Wave and themes.** A direct WebGL2 port of the openPS4 renderer using PS4 7.00 wave data: 9,664 vertices, 17,458 triangles, 96 bones, camera poses and a 266.67-second cycle. Eight color themes use original PS4 7.00 assets with calibrated wave palettes. There are no video themes.
-- **Input, launch and return.** Keyboard and gamepad only; fresh PS/Home entry after neutral state, XInput/browser priority, a read-only DS4 HID fallback for the owner's controller, hot-swap and focus repair. Game launch, window detection, two-phase return and playtime tracking use the existing bridge. No controller emulator is bundled.
-- **System pages.** Profile and avatars, notifications, music/interface volume, Windows output device, display modes and launcher monitor, startup, experimental desktop-hide mode and power actions. Notification history lives in the temporary WebView2 profile and does not persist across normal launches.
-- **NVIDIA performance.** FPS limit, DLSS presets, library version, update and restore through the NvidiaGameProfiler 2.1 CLI bridge. These are NVIDIA-specific features; live driver writes still require separate acceptance.
+### What works today
 
-### Verification
-
-- On 29 November 2026, all 39 cover-picker scenarios and the focused keyboard/gamepad regression suite passed without reported JS errors.
-- The local handoff records native WebView2 trials for launch/return, playtime persistence, focus handoff and in-game resource behavior.
-- This is not public-release certification. Long real-game sessions, Alt-Tab, physical-controller reconnect and sleep/resume, live NVIDIA writes, multi-monitor switching and desktop recovery remain separate acceptance items.
-- The previous packaged candidate is superseded by later source fixes; no new portable package is published here.
+- **Library and game pages.** A horizontal cover row with animated selection; a game page with cover, artwork, description, metadata, playtime and last launch.
+- **Adding games.** EXE selection, PSN edition search with IGDB fallback, and automatic descriptions and images.
+- **Options.** Rename, cover and background, EXE path, launch arguments, performance settings and removal from the library.
+- **What's New.** A PSN feed with new releases and hits, galleries and fullscreen screenshot viewing.
+- **Wave and themes.** A WebGL2 wave built from PS4 7.00 data and eight color themes on original PS4 7.00 assets.
+- **Controls and launch.** Keyboard, gamepad and an on-screen keyboard; game launch, return to the launcher and playtime tracking.
+- **System pages.** Profile, notifications, sound, displays, startup, desktop hiding and power.
+- **NVIDIA performance.** Per-game FPS limits, DLSS presets, and DLSS DLL update and restore.
 
 ### Technology
 
-Python, pywebview and Microsoft Edge WebView2; HTML/CSS/JavaScript without a frontend build step. The wave uses WebGL2 and a direct openPS4 renderer port. Metadata and images use PSN, IGDB, Steam and SteamGridDB. NVIDIA settings go through the NvidiaGameProfiler 2.1 CLI.
+Python with CEF/DXGI as the default Windows host and WebView2 as the fallback. The interface uses HTML/CSS/JavaScript without a frontend build step. Descriptions and images come from PSN, IGDB, Steam and SteamGridDB. NVIDIA settings go through the NvidiaGameProfiler 2.1 CLI bridge.
 
-The 1920×1080 scene is scaled as a whole, but broad resolution and DPI acceptance has not been completed.
+<a id="screenshots"></a>
 
-### Publication and rights
+## Скриншоты · Screenshots
 
-The repository contains only the README, license, `.gitignore` and screenshots. Source code and builds remain local. Configuration keys, game libraries, state, logs, caches, input recordings, full local paths and proprietary firmware assets are not published.
+### Библиотека и страницы игр · Library and game pages
 
-This project is not affiliated with or endorsed by Sony Interactive Entertainment. PlayStation, PS4 and DualShock are trademarks of their respective owners. Artwork, audio, branded assets and other proprietary materials belong to their respective rights holders. Project-owner permission does not replace rights-holder permission; any future public build requires a separate rights review.
+| &nbsp; | &nbsp; | &nbsp; |
+|:---:|:---:|:---:|
+| ![Приветствие](screenshots/01-welcome.jpg)<br>Приветствие · Welcome | ![Библиотека](screenshots/02-library.jpg)<br>Библиотека · Library | ![Страница игры](screenshots/03-game-page.jpg)<br>Страница игры · Game page |
+| ![Options](screenshots/04-options.jpg)<br>Options | ![Лента PSN](screenshots/14-whats-new-feed.jpg)<br>«Что нового» · What's New | ![Страница в ленте](screenshots/15-whats-new-hub.jpg)<br>Страница игры в ленте · Hub page |
+
+### Добавление и оформление игры · Adding and styling a game
+
+| &nbsp; | &nbsp; | &nbsp; |
+|:---:|:---:|:---:|
+| ![Выбор файла](screenshots/08-add-files.jpg)<br>Выбор файла · File browser | ![Системное ожидание](screenshots/09-add-loading.jpg)<br>Ожидание · Loading | ![Переименование](screenshots/10-rename-game.jpg)<br>Переименование · Renaming |
+| ![Источник обложки](screenshots/11-cover-sources.jpg)<br>Источник обложки · Cover source | ![Выбор обложки](screenshots/12-cover-picker.jpg)<br>Выбор обложки · Cover picker | ![Выбор фона](screenshots/13-background-picker.jpg)<br>Выбор фона · Background picker |
+
+### Производительность NVIDIA · NVIDIA performance
+
+| &nbsp; | &nbsp; | &nbsp; |
+|:---:|:---:|:---:|
+| ![Производительность](screenshots/05-performance.jpg)<br>Производительность · Performance | ![Пресеты DLSS](screenshots/06-performance-dlss.jpg)<br>Пресеты DLSS · DLSS presets | ![Режим FPS](screenshots/07-performance-fps.jpg)<br>Режим FPS · FPS modes |
+
+### Система и темы · System and themes
+
+| &nbsp; | &nbsp; | &nbsp; |
+|:---:|:---:|:---:|
+| ![Плашка](screenshots/16-notification-toast.jpg)<br>Всплывающая плашка · Toast | ![Профиль](screenshots/17-profile.jpg)<br>Профиль · Profile | ![Звук](screenshots/18-sound.jpg)<br>Звук · Sound |
+| ![Дисплеи](screenshots/19-displays.jpg)<br>Дисплеи · Displays | ![Запуск](screenshots/20-startup.jpg)<br>Запуск · Startup | ![Питание](screenshots/21-power.jpg)<br>Питание · Power |
+| ![Темы](screenshots/22-themes.jpg)<br>Темы · Themes | ![Экранная клавиатура](screenshots/23-on-screen-keyboard.jpg)<br>Экранная клавиатура · On-screen keyboard | &nbsp; |
+
+## Репозиторий и права · Repository and rights
+
+**RU.** Здесь только витрина: README, скриншоты и [лицензия](LICENSE). Исходники, сборки и личные данные лаунчера не публикуются. Проект не связан с Sony Interactive Entertainment и не одобрен ею. PlayStation, PS4 и DualShock — торговые марки их владельцев; обложки, звук и другие материалы принадлежат правообладателям.
+
+**EN.** This repository is a showcase only: the README, screenshots and [license](LICENSE). Launcher source code, builds and personal data are not published. The project is not affiliated with or endorsed by Sony Interactive Entertainment. PlayStation, PS4 and DualShock are trademarks of their respective owners; artwork, audio and other materials belong to their rights holders.
+
+Оригинальный текст и код проекта — по лицензии [MIT](LICENSE); сторонние материалы в неё не входят.
+
+Original project text and code are [MIT-licensed](LICENSE); third-party materials are not covered.
